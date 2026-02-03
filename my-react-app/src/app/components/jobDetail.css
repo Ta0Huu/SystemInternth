@@ -1,0 +1,244 @@
+.job-detail-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+}
+
+.job-detail-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #1b9e3d;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+.job-detail-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.job-detail-left {
+  flex: 2;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.job-detail-right {
+  flex: 1;
+}
+
+.job-detail-header h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.company-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.verified-icon {
+  background: #1b9e3d;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.job-tags-section {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.job-tag {
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: #e8f5e9;
+  color: #1b9e3d;
+}
+
+.job-info-item {
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.job-section {
+  margin: 2rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.job-section h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.job-section ol {
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.job-section li {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.job-section pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+  line-height: 1.8;
+  color: #555;
+}
+
+.job-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.apply-button {
+  flex: 1;
+  padding: 0.9rem 1.5rem;
+  background: #1b9e3d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.apply-button:hover {
+  background: #158a33;
+}
+
+.company-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.company-card h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.company-logo-large {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.company-card h4 {
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.verified-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+  color: #1b9e3d;
+  font-size: 0.9rem;
+}
+
+.contact-button {
+  width: 100%;
+  padding: 0.8rem;
+  background: #1b9e3d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #158a33;
+}
+
+.company-contact,
+.company-details,
+.company-location {
+  text-align: left;
+  margin: 1.5rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.company-contact h4,
+.company-details h4,
+.company-location h4 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  color: #222;
+}
+
+.company-contact p,
+.company-details p,
+.company-location p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .job-detail-content {
+    flex-direction: column;
+  }
+
+  .job-actions {
+    flex-direction: column;
+  }
+}

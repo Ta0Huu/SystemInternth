@@ -1,0 +1,128 @@
+.job-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.job-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.company-info {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.company-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logo-placeholder {
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.company-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.company-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+.company-category {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.recruiting-badge {
+  background-color: #ff4444;
+  color: white;
+  padding: 0.35rem 0.85rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.job-title {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.4;
+}
+
+.job-tags {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: #e8f5e9;
+  color: #1b9e3d;
+}
+
+.tag:nth-child(2) {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.job-details {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+  flex: 1;
+}
+
+.job-details p {
+  margin: 0.6rem 0;
+  line-height: 1.5;
+}
+
+.applicants-count {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #999;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
