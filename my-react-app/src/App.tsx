@@ -12,13 +12,19 @@ function App() {
   const [currentJobPage, setCurrentJobPage] = useState(1)
   const [selectedFilter, setSelectedFilter] = useState('ทั้งหมด')
   const [selectedJobId, setSelectedJobId] = useState<number | null>(null)
+  const [searchQuery, setSearchQuery] = useState('')
   const jobsPerPage = 12
 
   const filterOptions = ['ทั้งหมด', 'งานประจำ', 'ฝึกงาน', 'ทำงานออนไลน์']
 
-  const filteredJobs = selectedFilter === 'ทั้งหมด'
-    ? jobsData
-    : jobsData.filter((job) => job.jobType.includes(selectedFilter))
+  const filteredJobs = jobsData.filter((job) => {
+    const matchesFilter = selectedFilter === 'ทั้งหมด' || job.jobType.includes(selectedFilter)
+    const matchesSearch = searchQuery === '' || 
+      job.jobTitle.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      job.company.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      job.position.toLowerCase().includes(searchQuery.toLowerCase())
+    return matchesFilter && matchesSearch
+  })
 
   const totalJobPages = Math.ceil(filteredJobs.length / jobsPerPage)
   const startIndex = (currentJobPage - 1) * jobsPerPage
@@ -29,6 +35,7 @@ function App() {
     if (page === 'all-jobs') {
       setCurrentJobPage(1)
       setSelectedFilter('ทั้งหมด')
+      setSearchQuery('')
     }
   }
 
@@ -126,6 +133,18 @@ function App() {
         <div className="all-jobs-page">
           <div className="jobs-header">
             <h1>งานที่เปิดรับสมัคร {filteredJobs.length} ตำแหน่ง</h1>
+            <div className="search-container">
+              <input
+                type="text"
+                className="search-input"
+                placeholder="ค้นหาตำแหน่งงาน"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+              />
+              <button className="search-button">
+                🔍
+              </button>
+            </div>
           </div>
           <div className="filter-container">
             {filterOptions.map((filter) => (
